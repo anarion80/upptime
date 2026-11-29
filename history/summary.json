@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 917,
-    "timeDay": 454,
-    "timeWeek": 494,
-    "timeMonth": 515,
-    "timeYear": 934,
+    "timeDay": 471,
+    "timeWeek": 493,
+    "timeMonth": 510,
+    "timeYear": 932,
     "dailyMinutesDown": {}
   },
   {
@@ -23,15 +23,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/speedtest.nas.anarion.pl.ico",
     "slug": "speedtest",
     "status": "up",
-    "uptime": "97.20%",
+    "uptime": "97.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 673,
-    "timeDay": 470,
-    "timeWeek": 661,
-    "timeMonth": 664,
+    "timeDay": 579,
+    "timeWeek": 647,
+    "timeMonth": 665,
     "timeYear": 670,
     "dailyMinutesDown": {}
   },
@@ -47,10 +47,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 575,
-    "timeDay": 332,
+    "timeDay": 421,
     "timeWeek": 463,
-    "timeMonth": 493,
-    "timeYear": 554,
+    "timeMonth": 492,
+    "timeYear": 553,
     "dailyMinutesDown": {}
   },
   {
@@ -65,10 +65,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 617,
-    "timeDay": 495,
-    "timeWeek": 538,
+    "timeDay": 519,
+    "timeWeek": 536,
     "timeMonth": 508,
-    "timeYear": 597,
+    "timeYear": 596,
     "dailyMinutesDown": {}
   }
 ]
